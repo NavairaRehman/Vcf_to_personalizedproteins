@@ -1,0 +1,13 @@
+annotated_bcf/
+input_data/
+vcf2prot/vcf2prot/
+vcf2prot/fasta_files/
+vep_annotations/filtered_vcfs/
+vep_annotations/output_folder/
+ALL.chr1.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz
+ALL.chr1.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz.tbi
+enst_ids.txt
+GRCh37.primary_assembly.genome.fa
+GRCh37.primary_assembly.genome.fa.fai
+Homo_sapiens.GRCh37.87.chr.gff3
+reference_flat.fasta
